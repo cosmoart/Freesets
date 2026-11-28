@@ -807,5 +807,16 @@
 		"licenseLink": "https://skiper-ui.com/pricing",
 		"tags": ["React", "Animations", "Copy&Paste", "Shadcn"],
 		"added": "2026-11-04"
+	},
+	{
+		"id": 89,
+		"order": 65,
+		"name": "Animation Handbook",
+		"link": "https://matinmonshizadeh.github.io/animation-handbook/",
+		"img": "https://cdn.freesets.dev/components/animation-handbook.avif",
+		"license": "MIT",
+		"licenseLink": "https://github.com/matinmonshizadeh/animation-handbook/blob/main/LICENSE",
+		"tags": ["Animations", "CSS", "JavaScript"],
+		"added": "2026-11-28"
 	}
 ]
