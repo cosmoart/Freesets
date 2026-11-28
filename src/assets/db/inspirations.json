@@ -348,10 +348,12 @@
 	},
 	{
 		"id": 48,
-		"order": 78,
-		"name": "A1",
+		"order": 70,
+		"name": "A1 Gallery",
 		"link": "https://www.a1.gallery/",
-		"img": "https://cdn.freesets.dev/inspirations/a1gallery.webp"
+		"img": "https://cdn.freesets.dev/inspirations/a1gallery.webp",
+		"license": "Freemium",
+		"licenseLink": "https://www.a1.gallery/pricing"
 	},
 	{
 		"id": 49,
