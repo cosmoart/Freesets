@@ -47,3 +47,9 @@
 ^https?://support\.flaticon\.com
 # remixicon.com/license: client-side route, the server answers 404
 ^https?://remixicon\.com/license
+
+# Vercel Security Checkpoint
+^https?://(www\.)?npmx\.dev
+
+# Intermittent 429
+^https?://(www\.)?itch\.io

@@ -326,16 +326,6 @@
 	},
 	{
 		"id": 35,
-		"name": "Basicons",
-		"link": "https://www.basicons.com/",
-		"img": "https://cdn.freesets.dev/icons/iugy1xeoa4h1rk0xopit.webp",
-		"license": "MIT",
-		"licenseLink": "https://github.com/solomon-fibonacci/react-basicons/blob/main/LICENSE",
-		"tags": ["Package"],
-		"order": 40
-	},
-	{
-		"id": 36,
 		"name": "Clarity",
 		"link": "https://clarity.design/documentation/icons/shapes",
 		"img": "https://cdn.freesets.dev/icons/ldvm1lc29yfknxdzzm1a.webp",
@@ -344,7 +334,7 @@
 		"order": 38
 	},
 	{
-		"id": 37,
+		"id": 36,
 		"name": "Core UI Icons",
 		"link": "https://coreui.io/icons/",
 		"img": "https://cdn.freesets.dev/icons/coreuiicons.webp",
@@ -354,7 +344,7 @@
 		"order": 35
 	},
 	{
-		"id": 38,
+		"id": 37,
 		"name": "Unicorn icons",
 		"link": "https://unicornicons.com",
 		"img": "https://cdn.freesets.dev/icons/ocpqwxgjvphvpk6b44ed.webp",
@@ -365,7 +355,7 @@
 		"order": 35
 	},
 	{
-		"id": 39,
+		"id": 38,
 		"name": "Bootstrap Icons",
 		"link": "https://icons.getbootstrap.com/",
 		"img": "https://cdn.freesets.dev/icons/bootstrap.avif",
@@ -375,7 +365,7 @@
 		"order": 30
 	},
 	{
-		"id": 40,
+		"id": 39,
 		"order": 44,
 		"name": "Spectrum",
 		"link": "https://spectrums.framer.website/",
@@ -383,7 +373,7 @@
 		"tags": ["Logos"]
 	},
 	{
-		"id": 41,
+		"id": 40,
 		"name": "Sargam Icons",
 		"link": "https://sargamicons.com",
 		"img": "https://cdn.freesets.dev/icons/sargamicons.webp",
@@ -392,7 +382,7 @@
 		"order": 41
 	},
 	{
-		"id": 42,
+		"id": 41,
 		"order": 30,
 		"name": "magecdn SVG Loaders",
 		"link": "https://magecdn.com/tools/svg-loaders",
@@ -401,7 +391,7 @@
 		"tags": ["Loaders"]
 	},
 	{
-		"id": 43,
+		"id": 42,
 		"name": "Zwicon",
 		"link": "http://zwicon.com",
 		"img": "https://cdn.freesets.dev/icons/zwicon.webp",
@@ -410,7 +400,7 @@
 		"order": 20
 	},
 	{
-		"id": 44,
+		"id": 43,
 		"name": "Notion-style Icons",
 		"link": "https://maryamato88.gumroad.com/l/pbmkt",
 		"img": "https://cdn.freesets.dev/icons/Notion_Style_Icons_kpixkv.webp",
@@ -420,7 +410,7 @@
 		"order": 20
 	},
 	{
-		"id": 45,
+		"id": 44,
 		"name": "Flagpack",
 		"link": "https://flagpack.xyz",
 		"img": "https://cdn.freesets.dev/icons/w4emtntc7owwt8bu4etm.webp",
@@ -431,7 +421,7 @@
 		"order": 18
 	},
 	{
-		"id": 46,
+		"id": 45,
 		"order": 35,
 		"name": "OpenMoji",
 		"link": "https://openmoji.org/",
@@ -441,7 +431,7 @@
 		"licenseDescription": "\"You must give OpenMoji appropriate credit, and indicate if changes were made\""
 	},
 	{
-		"id": 47,
+		"id": 46,
 		"name": "Icon Freebies Glimsy",
 		"link": "https://orenjistudio.gumroad.com/l/glimsy",
 		"img": "https://cdn.freesets.dev/icons/Glimsy_bwpu4k.webp",
@@ -449,7 +439,7 @@
 		"order": 15
 	},
 	{
-		"id": 48,
+		"id": 47,
 		"order": 45,
 		"name": "Material Design Icons",
 		"link": "https://pictogrammers.com/library/mdi/",
@@ -458,7 +448,7 @@
 		"licenseLink": "https://pictogrammers.com/docs/general/license/"
 	},
 	{
-		"id": 49,
+		"id": 48,
 		"name": "Tilda Icons",
 		"link": "https://tilda.cc/free-icons/",
 		"img": "https://cdn.freesets.dev/icons/dxhlcgkgwque1gddimtd.webp",
@@ -468,7 +458,7 @@
 		"order": 15
 	},
 	{
-		"id": 50,
+		"id": 49,
 		"name": "Noun Project",
 		"link": "https://thenounproject.com/icons/",
 		"img": "https://cdn.freesets.dev/icons/g4ovyr2rjrlb7l5kqggf.webp",
@@ -478,7 +468,7 @@
 		"order": 10
 	},
 	{
-		"id": 51,
+		"id": 50,
 		"name": "IconaMoon",
 		"link": "https://www.figma.com/community/file/1014143897459418663",
 		"img": "https://cdn.freesets.dev/icons/ubb1mslpo6luz1pivm0n.webp",
@@ -486,7 +476,7 @@
 		"order": 7
 	},
 	{
-		"id": 52,
+		"id": 51,
 		"name": "Solar",
 		"link": "https://www.figma.com/community/file/1166831539721848736",
 		"img": "https://cdn.freesets.dev/icons/g5k7wqiikvrxcmevnhet.webp",
@@ -494,7 +484,7 @@
 		"order": 6
 	},
 	{
-		"id": 53,
+		"id": 52,
 		"name": "Icon Icons",
 		"link": "https://icon-icons.com",
 		"img": "https://cdn.freesets.dev/icons/icon-icons.webp",
@@ -504,7 +494,7 @@
 		"order": 6
 	},
 	{
-		"id": 54,
+		"id": 53,
 		"name": "FlatIcon",
 		"link": "https://www.flaticon.com/",
 		"img": "https://cdn.freesets.dev/icons/flaticon.webp",
@@ -514,7 +504,7 @@
 		"order": 6
 	},
 	{
-		"id": 55,
+		"id": 54,
 		"name": "Iconscout",
 		"link": "https://iconscout.com/icons",
 		"img": "https://cdn.freesets.dev/icons/iconscout.webp",
@@ -524,7 +514,7 @@
 		"order": 5
 	},
 	{
-		"id": 56,
+		"id": 55,
 		"name": "Untitled UI Icons",
 		"link": "https://www.untitledui.com/icons",
 		"img": "https://cdn.freesets.dev/icons/u0vnq5jvrwli4mzr4dl0.webp",
@@ -533,7 +523,7 @@
 		"order": 1
 	},
 	{
-		"id": 57,
+		"id": 56,
 		"order": 26,
 		"name": "IconPark",
 		"link": "https://iconpark.oceanengine.com/official",
@@ -542,7 +532,7 @@
 		"licenseLink": "https://github.com/bytedance/IconPark/blob/master/LICENSE"
 	},
 	{
-		"id": 58,
+		"id": 57,
 		"order": 11,
 		"name": "Gravity UI",
 		"link": "https://preview.gravity-ui.com/icons/",
@@ -552,7 +542,7 @@
 		"tags": ["Package", "React"]
 	},
 	{
-		"id": 59,
+		"id": 58,
 		"order": 8,
 		"name": "Octicons",
 		"link": "https://primer.style/foundations/icons",
@@ -562,7 +552,7 @@
 		"tags": ["Package"]
 	},
 	{
-		"id": 60,
+		"id": 59,
 		"order": 15,
 		"name": "SVG Flag Icons",
 		"link": "https://nucleoapp.com/svg-flag-icons",
@@ -570,7 +560,7 @@
 		"tags": ["Flags"]
 	},
 	{
-		"id": 61,
+		"id": 60,
 		"order": 13,
 		"name": "Unicons",
 		"link": "https://iconscout.com/unicons",
@@ -580,7 +570,7 @@
 		"tags": ["Package"]
 	},
 	{
-		"id": 62,
+		"id": 61,
 		"order": 13,
 		"name": "Iconic",
 		"link": "https://iconic.app/",
@@ -589,7 +579,7 @@
 		"licenseLink": "https://iconic.app/iconic-pro-license/"
 	},
 	{
-		"id": 63,
+		"id": 62,
 		"order": 67,
 		"name": "Isocons",
 		"link": "https://www.isocons.app/",
@@ -598,7 +588,7 @@
 		"tags": ["3D"]
 	},
 	{
-		"id": 64,
+		"id": 63,
 		"order": 48,
 		"name": "Pixelarticons",
 		"link": "https://pixelarticons.com/",
@@ -608,7 +598,7 @@
 		"tags": ["Pixelart", "Package"]
 	},
 	{
-		"id": 65,
+		"id": 64,
 		"order": 67,
 		"name": "Glow Icons",
 		"link": "https://www.glowui.com/icons",
@@ -617,7 +607,7 @@
 		"added": "2026-09-20"
 	},
 	{
-		"id": 66,
+		"id": 65,
 		"order": 74,
 		"name": "Animate UI Icons",
 		"link": "https://animate-ui.com/docs/icons",
@@ -626,7 +616,7 @@
 		"tags": ["Animated"]
 	},
 	{
-		"id": 67,
+		"id": 66,
 		"order": 50,
 		"name": "SVGicons",
 		"link": "https://svgicons.com/",

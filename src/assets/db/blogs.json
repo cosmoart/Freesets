@@ -118,14 +118,6 @@
 	},
 	{
 		"id": 16,
-		"order": 23,
-		"name": "Patterns.dev",
-		"img": "https://cdn.freesets.dev/blogs/mvif3lc9bdwrcjtfgsxh.webp",
-		"link": "https://www.patterns.dev",
-		"tags": ["Patterns"]
-	},
-	{
-		"id": 17,
 		"order": 20,
 		"name": "A List Apart",
 		"img": "https://cdn.freesets.dev/blogs/alistapart.webp",
@@ -133,7 +125,7 @@
 		"tags": ["Community"]
 	},
 	{
-		"id": 18,
+		"id": 17,
 		"order": 10,
 		"name": "Sitepoint",
 		"img": "https://cdn.freesets.dev/blogs/sitepoint.webp",
@@ -141,7 +133,7 @@
 		"tags": ["Learning"]
 	},
 	{
-		"id": 19,
+		"id": 18,
 		"order": 80,
 		"name": "The Shape of AI",
 		"img": "https://cdn.freesets.dev/blogs/shapeofai.webp",
@@ -149,7 +141,7 @@
 		"tags": ["AI", "Patterns"]
 	},
 	{
-		"id": 20,
+		"id": 19,
 		"order": 76,
 		"name": "Zajno Digital Studio",
 		"img": "https://cdn.freesets.dev/blogs/motionzajno.webp",
@@ -157,7 +149,7 @@
 		"tags": ["Animations", "Design"]
 	},
 	{
-		"id": 21,
+		"id": 20,
 		"order": 75,
 		"name": "Emil Kowalski",
 		"img": "https://cdn.freesets.dev/blogs/milkowalski.webp",
@@ -165,7 +157,7 @@
 		"tags": ["Animations", "Design"]
 	},
 	{
-		"id": 22,
+		"id": 21,
 		"order": 95,
 		"name": "Codrops",
 		"img": "https://cdn.freesets.dev/blogs/codrops.webp",
@@ -173,7 +165,7 @@
 		"tags": ["Three.js", "WebGL"]
 	},
 	{
-		"id": 23,
+		"id": 22,
 		"order": 48,
 		"name": "CSS Wizardry",
 		"link": "https://csswizardry.com/blog/",
@@ -181,7 +173,7 @@
 		"tags": ["CSS"]
 	},
 	{
-		"id": 24,
+		"id": 23,
 		"order": 67,
 		"name": "Ahmad Shadeed",
 		"link": "https://ishadeed.com/articles/",
@@ -189,7 +181,7 @@
 		"tags": ["CSS"]
 	},
 	{
-		"id": 25,
+		"id": 24,
 		"order": 66,
 		"name": "Sara Soueidan Blog",
 		"link": "https://www.sarasoueidan.com/blog/",
@@ -197,7 +189,7 @@
 		"tags": ["CSS", "Accessibility"]
 	},
 	{
-		"id": 26,
+		"id": 25,
 		"order": 78,
 		"name": "CSS Weekly",
 		"link": "https://css-weekly.com/",
@@ -205,7 +197,7 @@
 		"tags": ["Newsletter", "CSS", "Frontend"]
 	},
 	{
-		"id": 27,
+		"id": 26,
 		"order": 58,
 		"name": "Motion Magazine",
 		"link": "https://motion.dev/magazine",
