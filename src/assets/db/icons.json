@@ -622,5 +622,16 @@
 		"link": "https://svgicons.com/",
 		"img": "https://cdn.freesets.dev/icons/svgicons.avif",
 		"added": "2026-10-02"
+	},
+	{
+		"id": 67,
+		"order": 60,
+		"name": "Meteor Icons",
+		"link": "https://meteoricons.com/",
+		"img": "https://cdn.freesets.dev/icons/meteor-icons.avif",
+		"license": "MIT",
+		"licenseLink": "https://github.com/zkreations/meteor/blob/main/LICENSE",
+		"tags": ["Package"],
+		"added": "2026-12-12"
 	}
 ]
