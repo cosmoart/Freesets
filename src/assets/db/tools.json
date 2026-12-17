@@ -319,5 +319,15 @@
 		"img": "https://cdn.freesets.dev/tools/betterclaude.avif",
 		"tags": ["Plugins", "Mods"],
 		"added": "2026-11-04"
+	},
+	{
+		"id": 39,
+		"order": 72,
+		"name": "SpokesX Video Tools",
+		"link": "https://www.spokesx.com/tools",
+		"img": "https://cdn.freesets.dev/tools/spokesxvideotools.avif",
+		"license": "Free",
+		"tags": ["Video editor", "AI", "Subtitles", "Calculators"],
+		"added": "2026-12-17"
 	}
 ]
