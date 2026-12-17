@@ -13,6 +13,7 @@
 ^https?://(www\.)?lapa\.ninja
 ^https?://(www\.)?magnific\.com
 ^https?://(www\.)?maxibestof\.one
+^https?://(www\.)?nappy\.co
 ^https?://(www\.)?nga\.gov
 ^https?://(www\.)?openverse\.org
 ^https?://(www\.)?pexels\.com
@@ -36,6 +37,7 @@
 
 # Cloudflare challenge ("Just a moment...")
 ^https?://(www\.)?barnimages\.com
+^https?://(www\.)?fontsquirrel\.com
 ^https?://(www\.)?videezy\.com
 
 # Intermittent 403/429
@@ -50,6 +52,7 @@
 
 # Vercel Security Checkpoint
 ^https?://(www\.)?npmx\.dev
+^https?://(www\.)?shadcnblocks\.com
 
 # Intermittent 429
 ^https?://(www\.)?itch\.io
