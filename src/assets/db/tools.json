@@ -319,5 +319,14 @@
 		"img": "https://cdn.freesets.dev/tools/betterclaude.avif",
 		"tags": ["Plugins", "Mods"],
 		"added": "2026-11-04"
+	},
+	{
+		"id": 39,
+		"order": 78,
+		"name": "Qiayan Tools",
+		"link": "https://tools.qiayanai.com/",
+		"img": "https://cdn.freesets.dev/tools/qiayan-tools.avif",
+		"tags": ["Online tools", "PDF", "Images", "Developer tools"],
+		"added": "2026-12-19"
 	}
 ]
