@@ -633,5 +633,15 @@
 		"licenseLink": "https://github.com/zkreations/meteor/blob/main/LICENSE",
 		"tags": ["Package"],
 		"added": "2026-12-12"
+	},
+	{
+		"id": 68,
+		"order": 70,
+		"name": "IconZebra",
+		"link": "https://www.iconzebra.com",
+		"img": "https://cdn.freesets.dev/icons/iconzebra.avif",
+		"license": "Multiple",
+		"licenseLink": "https://www.iconzebra.com/license",
+		"added": "2026-12-27"
 	}
 ]
