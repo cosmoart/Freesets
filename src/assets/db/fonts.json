@@ -195,5 +195,15 @@
 		"link": "https://www.lapa.ninja/typeface/",
 		"img": "https://cdn.freesets.dev/fonts/lapa-ninja.webp",
 		"tags": ["Inspiration"]
+	},
+	{
+		"id": 26,
+		"order": 50,
+		"name": "Fontsona Presets",
+		"link": "https://fontsona.ai/presets/",
+		"img": "https://cdn.freesets.dev/fonts/fontsona-presets.avif",
+		"license": "Open source",
+		"tags": ["Pairings", "Multilingual"],
+		"added": "2026-12-29"
 	}
 ]
