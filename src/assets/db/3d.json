@@ -294,5 +294,16 @@
 		"license": "Multiple",
 		"added": "2026-09-20"
 
+	},
+	{
+		"id": 32,
+		"order": 45,
+		"name": "Horrd",
+		"link": "https://horrd.com/models/",
+		"img": "https://cdn.freesets.dev/3d/horrd.avif",
+		"license": "CC0",
+		"licenseLink": "https://horrd.com/cc0-models/",
+		"tags": ["Models"],
+		"added": "2026-12-29"
 	}
 ]
